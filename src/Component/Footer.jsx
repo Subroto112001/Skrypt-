@@ -1,75 +1,34 @@
-import {
+"use client";
 
-  Github,
-  Twitter,
-  Linkedin,
-
-} from "lucide-react";
 import React from "react";
+import { Share2, Mail, Code } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#05080c] pt-20 pb-10 border-t border-white/5">
-      <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 mb-16">
-        <div className="col-span-1 md:col-span-2">
-          <div className="flex items-center gap-2 mb-6">
-            <div className="w-6 h-6 bg-cyan-500 rounded transform rotate-45"></div>
-            <span className="text-xl font-bold">Skrypt</span>
-          </div>
-          <p className="text-slate-500 text-sm max-w-xs">
-            © 2024 Skrypt Labs. <br /> All rights reserved.
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-bold mb-6 text-sm tracking-wider">PLATFORM</h4>
-          <ul className="space-y-4 text-slate-400 text-sm">
-            <li>
-              <a href="#" className="hover:text-cyan-400 transition-colors">
-                Services
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-cyan-400 transition-colors">
-                Process
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-cyan-400 transition-colors">
-                Pricing
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 className="font-bold mb-6 text-sm tracking-wider">CONNECT</h4>
-          <ul className="space-y-4 text-slate-400 text-sm">
-            <li>
-              <a
-                href="#"
-                className="hover:text-cyan-400 transition-colors flex items-center gap-2"
-              >
-                <Twitter size={16} /> X/Twitter
-              </a>
-            </li>
-            <li>
-              <a
-                href="#"
-                className="hover:text-cyan-400 transition-colors flex items-center gap-2"
-              >
-                <Github size={16} /> GitHub
-              </a>
-            </li>
-            <li>
-              <a
-                href="#"
-                className="hover:text-cyan-400 transition-colors flex items-center gap-2"
-              >
-                <Linkedin size={16} /> LinkedIn
-              </a>
-            </li>
-          </ul>
+    <footer className="mt-auto border-t border-slate-900 py-10 relative z-10 bg-[#0B0F15] font-['Space_Grotesk']">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-6">
+        <p className="text-slate-500 text-sm">
+          © {new Date().getFullYear()} Skrypt Agency. All rights reserved.
+        </p>
+        <div className="flex gap-6">
+          <a
+            href="#"
+            className="text-slate-400 hover:text-[#7cd147] transition-colors"
+          >
+            <Share2 size={20} />
+          </a>
+          <a
+            href="#"
+            className="text-slate-400 hover:text-[#7cd147] transition-colors"
+          >
+            <Mail size={20} />
+          </a>
+          <a
+            href="#"
+            className="text-slate-400 hover:text-[#7cd147] transition-colors"
+          >
+            <Code size={20} />
+          </a>
         </div>
       </div>
     </footer>
